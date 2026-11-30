@@ -1,6 +1,6 @@
 # dsh-hand-note · 随手笔记
 
-[![version](https://img.shields.io/badge/version-0.7.1-6d5ef2)](https://github.com/amd47802574/dsh-hand-note/releases)
+[![version](https://img.shields.io/badge/version-0.7.2-6d5ef2)](https://github.com/amd47802574/dsh-hand-note/releases)
 [![dsh](https://img.shields.io/badge/DeepSeek%20Harness-0.2.0--rc.2-20c997)](https://github.com/anywhere-labs/deepseek-harness-desktop)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![market](https://img.shields.io/badge/dsh%20%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA-%E9%9A%8F%E6%89%8B%E7%AC%94%E8%AE%B0-orange)](https://awesome-dsh-plugin.com)
@@ -68,7 +68,7 @@
 
 - **选中即批注**：切到「预览」后点工具栏「✎ 批注」，在正文里选中文字，浮动「＋ 批注」按钮出现在选区旁；写下想法保存，批注与原文分离存储，不修改 Markdown 正文
 - **右侧批注栏**：批注按创建时间排成卡片，显示被引用的原文和备注；点卡片自动滚动定位并加亮原文，支持原地编辑与删除，数量在工具栏按钮上实时显示
-- **高亮持久化**：批注锚点保存引用文字 + 前后文 + 渲染文本偏移，正文轻微改动后优先按上下文重新定位；高亮用 CSS Custom Highlight API 绘制，不改 React 生成的 DOM
+- **醒目高亮**：批注文字用类似 WPS 的黄色高亮层标出，不开批注面板也能在预览里看到；当前选中的批注颜色更深，点击高亮可直接打开右侧批注栏。批注锚点保存引用文字 + 前后文 + 渲染文本偏移，正文轻微改动后优先按上下文重新定位
 - **独立文件**：全部批注存于库根目录 `annotations.json`，按笔记 id 分组；笔记改名、移动、回收站恢复自动迁移，彻底删除时一并清理
 - **可关闭**：`Esc` 先收起正在写的批注框，再退出批注模式；切回「编辑」自动退出
 
@@ -213,6 +213,11 @@ A：先确认配对写对（行内两个 `$`、块级两个 `$$` 或 `\[...\]`�
 - **Node**：`^22.19.0 || >=24.0.0`
 
 ## 📝 更新日志
+
+### 0.7.2
+
+- 修复：批注高亮改为正文上方的黄色覆盖层，不再依赖 CSS Custom Highlight API；即使关闭批注面板，预览中也能看到被批注的文字，点击高亮可直接打开批注面板
+- 体验：当前选中的批注使用更深的黄色高亮，与普通批注区分
 
 ### 0.7.1
 
