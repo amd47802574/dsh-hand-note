@@ -1,7 +1,7 @@
 # dsh-hand-note · 随手笔记
 
 [![version](https://img.shields.io/badge/version-0.7.7-6d5ef2)](https://github.com/amd47802574/dsh-hand-note/releases)
-[![dsh](https://img.shields.io/badge/DeepSeek%20Harness-0.2.0--rc.2-20c997)](https://github.com/anywhere-labs/deepseek-harness-desktop)
+[![dsh](https://img.shields.io/badge/DeepSeek%20Harness-0.3.0--rc.2-20c997)](https://github.com/anywhere-labs/deepseek-harness-desktop)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![market](https://img.shields.io/badge/dsh%20%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA-%E9%9A%8F%E6%89%8B%E7%AC%94%E8%AE%B0-orange)](https://awesome-dsh-plugin.com)
 
@@ -209,11 +209,17 @@ A：先确认配对写对（行内两个 `$`、块级两个 `$$` 或 `\[...\]`�
 
 ## 🧭 兼容性
 
-- **宿主**：DeepSeek Harness `0.2.0-rc.2`（`peerDependencies` 声明）
+- **宿主**：DeepSeek Harness `0.3.0-rc.2`（`engines.dsh` / `peerDependencies` 声明）
 - **平台**：Windows / macOS / Linux 均可用（默认库在用户主目录，无盘符依赖）
 - **Node**：`^22.19.0 || >=24.0.0`
 
 ## 📝 更新日志
+
+### 0.8.3
+
+- 适配 DeepSeek Harness 0.3.0-rc.2：`engines.dsh` 与四条 `peerDependencies` 升到 `^0.3.0-rc.2`
+- 适配 0.3.0 的 webServer 路由权限（显式 `auth: 'anonymous'`，路由自带 token/origin 校验）
+- 适配 `conversation.chat.turnTail` 的 list 槽位（`id: 'kb-writeback'`）
 
 ### 0.8.2
 
